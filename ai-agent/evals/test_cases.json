@@ -1,0 +1,18 @@
+[
+  {
+    "input": "Покажи доступные арены на завтра",
+    "expected_actions": ["get_list_of_arenas"]
+  },
+  {
+    "input": "Покажи свободные слоты для манежа 1 на завтра",
+    "expected_actions": ["get_available_slots"]
+  },
+  {
+    "input": "Покажи свободные слоты на завтра",
+    "expected_actions": ["request_missing_information"]
+  },
+  {
+    "input": "Какие правила отмены брони?",
+    "expected_actions": ["request_missing_information"]
+  }
+]
